@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101010">
+  <meta name="description" content="Vaishnav M — Python Full-Stack Developer focused on Generative AI and REST APIs.">
+  <title>Vaishnav M — Python Full-Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#top" aria-label="Vaishnav home">VM<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span></button>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="#work">Work</a><a href="#about">About</a><a href="#skills">Stack</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero section-wrap">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> HELLO, I'M VAISHNAV <span class="location">/ KERALA, INDIA</span></p>
+          <h1 class="hero-name">VAISHNAV<br>MURUKAN<span class="period">.</span></h1>
+          <p class="hero-role">PYTHON FULL-STACK DEVELOPER <span>/</span> GENERATIVE AI</p>
+          <p class="hero-description">I'm a Python full-stack developer and Computer Science graduate interested in building useful applications with backend technologies, modern interfaces, and Generative AI.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↘</span></a>
+            <a class="text-link" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="availability"><span class="status-dot"></span> Seeking entry-level developer opportunities</div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="portrait-frame">
+            <img src="assets/profile.jpg" alt="Vaishnav seated in a photography studio" fetchpriority="high">
+            <span class="portrait-index">PORTRAIT — 01</span>
+          </div>
+          <div class="portrait-caption"><span>VAISHNAV M</span><span>PYTHON · FULL-STACK · GEN AI</span></div>
+          <span class="hero-side-note">A LITTLE ABOUT WHAT I BUILD&nbsp; ↙</span>
+        </div>
+        <div class="hero-bottom"><span>PORTFOLIO / 2026</span><a href="#work">SCROLL TO EXPLORE <span>↓</span></a></div>
+      </section>
+
+      <section class="intro-strip section-wrap reveal" id="about">
+        <p class="section-kicker">01 / ABOUT</p>
+        <div class="intro-content">
+          <h2>Curious by nature.<br><span class="muted-heading">Developer by practice.</span></h2>
+          <div class="intro-text">
+            <p>I'm a Computer Science and Engineering graduate from the College of Engineering Kidangoor. I build REST APIs with Django REST Framework and FastAPI, React front ends, and LLM-powered applications.</p>
+            <p>My recent work includes a Retrieval-Augmented Generation assistant for health-insurance policies and a multimodal sentiment analysis platform.</p>
+            <a class="text-link" href="assets/resume.pdf" target="_blank" rel="noopener">View résumé <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="work-section section-wrap" id="work">
+        <div class="section-heading reveal"><p class="section-kicker">02 / SELECTED WORK</p><h2>Projects with<br><span class="muted-heading">a purpose.</span></h2><p class="heading-note">A closer look at two projects from my development journey.</p></div>
+
+        <article class="project project-insure reveal">
+          <div class="project-topline"><span>01 — 2026</span><span>PYTHON / RAG / BACKEND</span></div>
+          <div class="project-layout">
+            <div class="project-copy">
+              <p class="project-type">HEALTH INSURANCE · AI ASSISTANT</p>
+              <h3>Insure<span>AI.</span></h3>
+              <p class="project-lead">A health insurance policy assistant that makes policy information easier to understand and explore.</p>
+              <p class="project-description">Built a Retrieval-Augmented Generation pipeline that extracts policy PDFs page by page, splits text into overlapping chunks, and retrieves relevant policy content for grounded answers. Responses cite source pages and acknowledge when the policy does not contain an answer.</p>
+              <div class="tag-list"><span>Python</span><span>Django REST Framework</span><span>ChromaDB</span><span>Sentence Transformers</span><span>pypdf</span><span>Groq API</span><span>SQLite</span></div>
+              <div class="project-features"><p>POLICY UPLOAD & DOCUMENT MANAGEMENT</p><p>SEMANTIC RETRIEVAL & SOURCE-PAGE CITATIONS</p><p>POLICY SUMMARIES, COVERAGE & EXCLUSIONS</p></div>
+              <a class="project-link" href="https://github.com/VaishnavMurukan/InsureAI" target="_blank" rel="noopener">Explore InsureAI on GitHub <span>↗</span></a>
+            </div>
+            <div class="project-visual insure-visual" aria-label="InsureAI project visual">
+              <div class="mock-window">
+                <div class="mock-bar"><i></i><i></i><i></i><span>INSUREAI / POLICY ASSISTANT</span></div>
+                <div class="mock-content"><div class="mock-label">YOUR POLICY, MADE CLEAR</div><div class="mock-title">Ask your<br>policy anything.</div><div class="mock-card"><span class="mock-icon">＋</span><div><b>Health policy.pdf</b><small>Document processed · Pages indexed</small></div><span class="check">✓</span></div><div class="mock-question">What is covered under this policy?</div><div class="mock-answer">Based on the retrieved policy sections, here are the relevant coverage details…<small> SOURCE · PAGE 08</small></div></div>
+              </div>
+              <span class="visual-note">RETRIEVE / UNDERSTAND / ANSWER</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project project-sensys reveal">
+          <div class="project-topline"><span>02 — 2026</span><span>MULTIMODAL / FULL-STACK / AI</span></div>
+          <div class="project-layout">
+            <div class="project-copy">
+              <p class="project-type">SOCIAL MEDIA · MULTIMODAL ANALYSIS</p>
+              <h3>SENSYS<span>.</span></h3>
+              <p class="project-lead">A multimodal sentiment analysis platform for exploring sentiment across social media content.</p>
+              <p class="project-description">Developed a full-stack social media simulation supporting text, image and video posts, comments, reactions, and AI bots. Integrated LLaMA 3.3 through Groq for text sentiment, BLIP for image captioning, and OpenCV for video-frame extraction. Interactive dashboards visualize sentiment trends across users, hashtags and posts.</p>
+              <div class="tag-list"><span>Python</span><span>FastAPI</span><span>Flask</span><span>React.js</span><span>Chart.js</span><span>BLIP</span><span>OpenCV</span><span>Groq API</span></div>
+              <div class="project-features"><p>TEXT, IMAGE & VIDEO POST SIMULATION</p><p>AI BOTS WITH PREDEFINED & CUSTOM PERSONALITIES</p><p>SENTIMENT DASHBOARDS & RESEARCH PAPER</p></div>
+              <a class="project-link" href="https://github.com/VaishnavMurukan/PROJECT" target="_blank" rel="noopener">Explore SENSYS on GitHub <span>↗</span></a>
+            </div>
+            <div class="project-visual sensys-visual" aria-label="SENSYS project visual">
+              <div class="analytics-window"><div class="analytics-head"><span>SENSYS / INSIGHTS</span><span class="live-label">● LIVE DATA</span></div><div class="analytics-title">Sentiment overview</div><div class="analytics-sub">A view across social content</div><div class="sentiment-row"><div><small>POSITIVE</small><b>Positive</b></div><div><small>NEUTRAL</small><b>Neutral</b></div><div><small>NEGATIVE</small><b>Negative</b></div></div><div class="chart-area"><div class="chart-label">SENTIMENT ACTIVITY</div><div class="bars"><i style="height:38%"></i><i style="height:57%"></i><i style="height:45%"></i><i style="height:76%"></i><i style="height:61%"></i><i style="height:88%"></i><i style="height:69%"></i><i style="height:96%"></i><i style="height:72%"></i><i style="height:84%"></i><i style="height:63%"></i><i style="height:91%"></i></div><div class="chart-axis"><span>POSTS</span><span>USERS</span><span>HASHTAGS</span></div></div></div>
+              <span class="visual-note">TEXT / IMAGE / VIDEO</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section class="skills-section section-wrap" id="skills">
+        <div class="section-heading reveal"><p class="section-kicker">03 / TOOLKIT</p><h2>Tools of<br><span class="muted-heading">the trade.</span></h2></div>
+        <div class="skills-grid reveal">
+          <div class="skill-group"><p>LANGUAGES</p><h3>Python<br>JavaScript<br>SQL</h3></div>
+          <div class="skill-group"><p>BACKEND & APIs</p><h3>Django<br>Django REST Framework<br>FastAPI<br>Flask<br>REST API Design<br>JWT Authentication</h3></div>
+          <div class="skill-group"><p>FRONTEND</p><h3>React.js<br>Vite<br>HTML<br>CSS</h3></div>
+          <div class="skill-group"><p>GENERATIVE AI & RAG</p><h3>RAG<br>LLMs / LLaMA 3.3<br>Prompt Engineering<br>Embeddings<br>Semantic Search<br>Sentence Transformers<br>Hugging Face Transformers<br>NLP / Sentiment Analysis</h3></div>
+          <div class="skill-group"><p>DATABASES & VECTOR STORES</p><h3>PostgreSQL<br>ChromaDB<br>MongoDB<br>SQL</h3></div>
+          <div class="skill-group"><p>TOOLS</p><h3>Git<br>GitHub<br>Postman</h3></div>
+        </div>
+      </section>
+
+      <section class="education-section section-wrap reveal">
+        <p class="section-kicker">04 / EDUCATION & TRAINING</p>
+        <div class="education-row"><div><h3>College of Engineering Kidangoor</h3><p>Bachelor of Technology · Computer Science and Engineering</p></div><span>GRADUATED 2026</span></div>
+        <div class="education-row"><div><h3>HACA Techschool</h3><p>Python, Django and Generative AI Course · Six-month program</p></div><span>JUNE 2026 — PRESENT</span></div>
+      </section>
+
+      <section class="contact-section section-wrap" id="contact">
+        <div class="contact-inner reveal"><p class="section-kicker">05 / CONTACT</p><h2>Let's build<br><span class="muted-heading">something useful.</span></h2><p class="contact-copy">I'm seeking an entry-level opportunity in Python development, Django development, or Generative AI development.</p><a class="email-link" href="mailto:vaishnav6544@gmail.com">vaishnav6544@gmail.com <span>↗</span></a><div class="contact-meta"><a href="tel:+919633433537">+91 96334 33537</a><a href="https://www.linkedin.com/in/vaishnavmurukan/" target="_blank" rel="noopener">LINKEDIN ↗</a><a href="https://github.com/VaishnavMurukan" target="_blank" rel="noopener">GITHUB ↗</a></div></div>
+      </section>
+    </main>
+    <footer class="site-footer section-wrap"><a class="wordmark" href="#top">VM<span>.</span></a><span>DESIGNED & BUILT BY VAISHNAV M</span><a href="#top">BACK TO TOP ↑</a></footer>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
